@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking - Hotels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">EasyStay</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hotels.html" class="active">Hotels</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="bookings.html">My Bookings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Explore Hotels</h1>
+
+        <div class="filter-section">
+            <div class="filter-group">
+                <label for="city-filter">Filter by City</label>
+                    <select id="city-filter">
+                        <option value="">All Cities</option>
+                    </select>
+            </div>
+            <div class="filter-buttons">
+                <button class="btn btn-primary" style="margin:0; width:auto;">Search</button>
+            </div>
+        </div>
+
+        <div class="grid-container" id="hotels-container">
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Hotel Image" class="card-img">
+                <div class="card-body">
+                    <h3 class="card-title">Grand Plaza Hotel</h3>
+                    <p class="card-info"><strong>City:</strong> New York</p>
+                    <p class="card-info">Rating: ★★★★★</p>
+                    <a href="rooms.html?hotelId=1" class="btn btn-primary">View Rooms</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Hotel Image" class="card-img">
+                <div class="card-body">
+                    <h3 class="card-title">Seaside Resort</h3>
+                    <p class="card-info"><strong>City:</strong> Miami</p>
+                    <p class="card-info">Rating: ★★★★☆</p>
+                    <a href="rooms.html?hotelId=2" class="btn btn-primary">View Rooms</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 EasyStay. All rights reserved.</p>
+    </footer>
+<script src="app.js"></script>
+</body>
+</html>

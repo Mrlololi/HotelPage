@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking - My Bookings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">EasyStay</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hotels.html">Hotels</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="bookings.html" class="active">My Bookings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">My Booked Rooms</h1>
+
+        <div class="filter-section">
+            <div class="filter-group">
+                <label for="booking-city-filter">Filter by City</label>
+                <select id="booking-city-filter">
+                    <option value="">All Cities</option>
+                    <option value="New York">New York</option>
+                    <option value="London">London</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hotel</th>
+                        <th>Room</th>
+                        <th>User Info</th>
+                        <th>Dates & Status</th>
+                        <th>Total Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="bookings-table-body">
+                    <tr>
+                        <td>
+                            <img src="https://via.placeholder.com/60" alt="Hotel"><br>
+                            <strong>Grand Plaza</strong><br>
+                            <small>New York</small>
+                        </td>
+                        <td>
+                            <img src="https://via.placeholder.com/60" alt="Room"><br>
+                            <strong>Deluxe Suite</strong><br>
+                            <small>$150/night</small>
+                        </td>
+                        <td>
+                            John Doe<br>
+                            <small>+1 234 567 890</small>
+                        </td>
+                        <td>
+                            In: 2023-11-01<br>
+                            Out: 2023-11-05<br>
+                            <span style="color: green; font-weight:bold;">Confirmed</span>
+                        </td>
+                        <td><strong>$600</strong></td>
+                        <td>
+                            <button class="btn btn-danger">Cancel Booking</button>
+                        </td>
+                    </tr>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 EasyStay. All rights reserved.</p>
+    </footer>
+<script src="app.js"></script>
+</body>
+</html>
